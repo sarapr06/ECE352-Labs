@@ -1,6 +1,8 @@
 # ECE352-Labs
 RISC-V (Nios V) assembly and Verilog from ECE352: Computer Organization at the University of Toronto. The first five labs target the DE1-SoC Computer System in CPUlator. The final project extends a multicycle processor with vector instructions.
 
+Lab partner: [Jessica Fu](https://www.linkedin.com/in/jessica-xuezheng-fu/)
+
 ## Lab1
 Introduction to Nios V assembly and memory-mapped I/O. Loops over a byte array and shows its values on the red LEDs, with a software delay between steps.
 
